@@ -1,0 +1,57 @@
+@import './styles/manga.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--ink-black);
+  background-image:
+    radial-gradient(circle at 15% 10%, rgba(168, 85, 247, 0.22) 0%, transparent 42%),
+    radial-gradient(circle at 85% 18%, rgba(0, 240, 255, 0.16) 0%, transparent 38%),
+    radial-gradient(circle at 50% 80%, rgba(255, 30, 122, 0.14) 0%, transparent 48%),
+    linear-gradient(180deg, #0b0714 0%, #140929 52%, #0b0714 100%);
+  color: var(--text-main);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b0714;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a0845;
+  border: 2px solid #ffd600;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ff1e7a;
+}
